@@ -1,5 +1,3 @@
-export const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-export const simulateSave = async (data) => {
-  await delay(850);
-  return data;
-};
+export function delay(ms = 500) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}

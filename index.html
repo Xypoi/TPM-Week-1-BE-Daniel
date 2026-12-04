@@ -47,7 +47,17 @@
           </thead>
           <tbody id="tabel-user-body-admin"></tbody>
         </table>
+        <!--tambah profil-->
         <h1>Tambah profil</h1>
+        <form id="form-tambah-user">
+          <input type="text" id="tambah-nama" placeholder="Nama" required />
+          <input type="text" id="tambah-jurusan" placeholder="Jurusan" required />
+          <input type="number" id="tambah-nim" placeholder="NIM" required />
+          <input type="number" id="tambah-umur" placeholder="Umur" required />
+          <input type="email" id="tambah-email" placeholder="Email" required />
+          <button type="submit" id="submit-tambah-user">Tambah Data</button>
+        </form>
+        <p id="error-tambah-user" class="hidden"></p>
       </div>
       <!--Menu user-->
       <div id="menu-user" class="hidden">
@@ -72,7 +82,7 @@
               <th>Nama</th>
               <th>Jurusan</th>
               <th>NIM</th>
-              <th>Umur</th>
+              <th>Umur</th
               <th>Email</th>
             </tr>
           </thead>

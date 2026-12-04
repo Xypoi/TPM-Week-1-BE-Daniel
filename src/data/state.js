@@ -9,16 +9,50 @@ let User = [
   },
   {
     id: 2,
-    nama: "",
-    Jurusan: "",
+    nama: "Udin",
+    Jurusan: "cs",
     NIM: 3030303030,
     Umur: 111,
-    email: "",
+    email: "-",
+  },
+  {
+    id: 3,
+    nama: "Zulfikar",
+    Jurusan: "cs",
+    NIM: 3030303030,
+    Umur: 21,
+    email: "zulfi@email.email.com",
+  },
+  {
+    id: 4,
+    nama: "Daniel Hadianto",
+    Jurusan: "cs",
+    NIM: 3030303,
+    Umur: 21,
+    email: "zdani@email.email.com",
   },
 ];
+
 export const getData = () => [...User];
 
-export const findItem = (id) => user.find((item) => item.id === id);
+export const findItem = (id) => User.find((item) => item.id === id);
+
+export function addItem(dataBaru) {
+  const maxId = User.reduce((max, item) => Math.max(max, item.id || 0), 0);
+
+  const itemBaru = {
+    id: maxId + 1,
+    nama: (dataBaru.nama || "").trim(),
+    Jurusan: (dataBaru.Jurusan || "").trim(),
+    NIM: Number(dataBaru.NIM) || 0,
+    Umur: Number(dataBaru.Umur) || 0,
+    email: (dataBaru.email || "").trim(),
+  };
+
+  User.push(itemBaru);
+  return itemBaru;
+}
+
 let admin = [
   {
     username: "Daniel",

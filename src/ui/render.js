@@ -33,8 +33,8 @@ export function renderTabelUser(dataItems, idTbody = "tabel-user-body") {
       item.id,
       item.nama || "-",
       item.Jurusan || "-",
-      item.NIM,
-      item.Umur,
+      item.NIM || "-",
+      item.Umur || "-",
       item.email || "-",
     ];
 

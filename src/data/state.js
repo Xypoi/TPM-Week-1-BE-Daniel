@@ -1,4 +1,4 @@
-let items = [
+let User = [
   {
     id: 1,
     nama: "Daniel",
@@ -16,3 +16,23 @@ let items = [
     email: "",
   },
 ];
+export const getData = () => [...User];
+
+export const findItem = (id) => user.find((item) => item.id === id);
+let admin = [
+  {
+    username: "Daniel",
+    password: "@Binus",
+  },
+  {
+    username: "Admin",
+    password: "123456",
+  },
+];
+
+export function validateAdmin(inputUsername, inputPassword) {
+  return admin.some(
+    (akun) =>
+      akun.username === inputUsername && akun.password === inputPassword,
+  );
+}

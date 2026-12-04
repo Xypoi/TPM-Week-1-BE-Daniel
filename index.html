@@ -7,20 +7,77 @@
   </head>
   <body>
     <main>
-      <button id="admin-btn">Admin</button>
-      <button id="user-btn">User</button>
+      <button id="admin-btn" class="">Admin</button>
+      <button id="user-btn" class="">User</button>
+
+      <!--Menu Admin-->
+      <div id="menu-admin-login" class="hidden">
+        <h1>Menu Admin</h1>
+        <!--Username-->
+
+        <h4 id="judul-admin">username</h4>
+        <form id="form-username" novalidate>
+          <div class="field">
+            <input type="text" name="" id="username-input" />
+          </div>
+        </form>
+        <!--Password-->
+        <h4 id="judul">password</h4>
+        <form id="form-password" novalidate>
+          <div class="field">
+            <input type="password" name="" id="password-input" />
+            <p id="error-password" class="error-text hidden"></p>
+          </div>
+        </form>
+        <button id="submit-Admin" type="button">Submit</button>
+      </div>
+      <!--menu-lanjutan-admin-->
+      <div id="menu-lanjutan-admin" class="hidden">
+        <h1>Cek Profil</h1>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nama</th>
+              <th>Jurusan</th>
+              <th>NIM</th>
+              <th>Umur</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody id="tabel-user-body-admin"></tbody>
+        </table>
+        <h1>Tambah profil</h1>
+      </div>
+      <!--Menu user-->
       <div id="menu-user" class="hidden">
-        <h1 id="judul">Tolong Input Nama Anda</h1>
+        <h4 id="judul-user">Tolong Input Nama Yang Ingin Di Cari</h4>
         <form id="form-nama" novalidate>
           <div class="field">
             <input type="text" name="" id="nama-input" />
             <p id="error-nama" class="error-text hidden"></p>
           </div>
         </form>
-        <button id="submit-nama" type="button">Submit</button>
+        <button id="submit-user" type="button">Submit</button>
       </div>
-      <div id="menu-lanjutan" class="hidden field" style="margin-top: 10px">
-        anjay
+      <div
+        id="menu-lanjutan-user"
+        class="hidden field"
+        style="margin-top: 10px"
+      >
+        <table border="1">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nama</th>
+              <th>Jurusan</th>
+              <th>NIM</th>
+              <th>Umur</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody id="tabel-user-body"></tbody>
+        </table>
       </div>
     </main>
     <script type="module" src="src/app.js"></script>
